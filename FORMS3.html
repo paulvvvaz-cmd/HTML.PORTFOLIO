@@ -1,0 +1,180 @@
+<html>
+ <head>
+  <title>Forms-3</title>
+ </head>
+ <body bgcolor="#c8e9d3" text="#003311">
+   <h1 ><center><b><font face="times new roman"F><ins>FORMS</ins></font></b></h1></body></center>
+   <hr width="95%" align="center" size="2" color="#003311">
+     <p><h3><center>
+        <abbr title="HyperText Markup Language">HTML </abbr> invented by<cite> Sir Tim Berners-Lee </cite> in 1991. An HTML form is a section of a webpage used to collect 
+        information and input from users. It allows users to enter details, select options and submit information through various 
+        form elements such as text boxes, checkboxes, radio buttons, dropdown lists and submit buttons. Forms are commonly used for 
+        registration, login, feedback, contact and online application purposes.   
+        <pre></h3></p></center>
+         <h3 align="center"><q>The secret of getting ahead is getting started.</q>&mdash;<cite>Mark Twain</cite></h3>
+        </pre>
+    </p>
+    <form>
+     <fieldset>
+      <legend>PERSONAL-INFORMATION</legend><BR>
+        <LABEL="NAME">NAME:</LABEL>
+          <INPUT TYPE="TEXT" SIZE="30" MAXLENGTH="30" PLACEHOLDER="Enter your name" REQUIRED>
+          <right-align><INPUT TYPE="SEARCH" PLACEHOLDER="search name"></right-align><BR><BR>
+        <LABEL="ADDRESS">ADDRESS:</LABEL>
+          <textarea ROWS="3" COLS="30" PLACEHOLDER="Enter your address" REQUIRED></textarea><br><br>
+        <label="STATE">STATE</label>
+          <select NAME="state"> 
+            <option selected disabled>Enter your residential state</option>
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+            </select><br><br>
+        <label="EMAIL">EMAIL:</label>
+          <INPUT TYPE="EMAIL" SIZE="30" MAXLENGTH="30" PLACEHOLDER="Enter your email"><br><br>
+        <LABEL>PHONE NUMBER:</LABEL>
+          <INPUT TYPE="TEL" NAME="PHONE NUMBER" SIZE="10" MAXLENGTH="10" PATTERN="[0-9]{10}"
+          PLACEHOLDER="Enter your phone number" REQUIRED><BR><BR>
+        <label>PASSWORD:</label>
+          <INPUT TYPE="PASSWORD" MAXLENGTH="5" PLACEHOLDER="Enter your password" REQUIRED><BR><BR>
+        <label>PINCODE:</label>
+          <INPUT TYPE="TEL" MAXLENGTH="6" PATTERN="[0-9]{6}" PLACEHOLDER="Enter your pincode">
+          <BR><BR>
+        <label="date">DATE OF BIRTH:</label>
+          <INPUT TYPE="DATE" PLACEHOLDER="Enter your date of birth"><BR><BR>
+        <LABEL="AGE">AGE:</LABEL>
+          <INPUT TYPE="NUMBER" NAME="AGE" MAXLENGTH="3" MIN="1" MAX="140" PLACEHOLDER="Enter your 
+          age"><BR><BR>
+        <LABEL>RATE US:</LABEL>
+          <INPUT TYPE="RANGE" MIN="1" MAX="10" VALUE="5" STEP="1"><BR><BR>
+        <LABEL="GENDER"> GENDER:</LABEL>
+          <INPUT TYPE="RADIO" NAME="GENDER" VALUE="MALE">
+        <LABEL>MALE</LABEL>
+          <INPUT TYPE="RADIO" NAME="GENDER" VALUE="FEMALE">
+        <LABEL>FEMALE</LABEL>
+          <INPUT TYPE="RADIO" NAME="GENDER" VALUE="TRANSGENDER">
+        <LABEL>TRANSGENDER</LABEL><BR><BR> 
+        <LABEL>PICK A COLOUR FOR YOUR HOUSE:</LABEL>
+          <INPUT TYPE="COLOR" VALUE="#ff0000"><BR><BR>
+        <LABEL>SET A METING WITH US:</LABEL>
+          <INPUT TYPE="DATETIME-local"><BR><BR>
+        <LABEL>INTERESTED IN THE FOLLOWING:</LABEL>
+          <INPUT TYPE="CHECKBOX" VALUE="1BHK"> 1BHK
+          <INPUT TYPE="CHECKBOX" VALUE="2BHK"> 2BHK
+          <INPUT TYPE="CHECKBOX" VALUE="3BHK"> 3BHK<BR><BR>
+        <label>WHICH MARBLE DO YOU PREFER?</label>
+          <INPUT TYPE="DATALIST" list="marble" PLACEHOLDER="Enter your preferred marble">
+          <datalist id="marble">
+            <option >Italian Marble</option>
+            <hidden value="you can use option closing and opening tag or even the
+            option value=""tag as well."></hidden>"
+            <option value="Indian Marble">
+            <option value="Turkish Marble">
+            <option value="Spanish Marble">
+            <option value="Greek Marble">
+          </datalist><BR><BR>
+        <LABEL>SELECT RENOVATION TYPE:</LABEL>
+          <SELECT>
+              <OPTION SELECTED DISABLED>Select renovation type</OPTION>
+            <OPTGROUP LABEL="INTERIOR RENOVATION">
+              <option>Living Room</option>
+              <option>Bedroom</option>
+              <option>Kitchen</option>
+              <option>Bathroom</option>
+              <option>Dining Area</option>
+            </OPTGROUP>
+            <OPTGROUP LABEL="EXTERIOR RENOVATION">
+              <option>Balcony</option>
+              <option>Terrace</option>
+              <option>Garden</option>
+              <option>Exterior Painting</option>
+            </optgroup>
+            <optgroup label="Structural Renovation">
+              <option>Flooring</option>
+              <option>Roof Repair</option>
+              <option>Wall Demolition</option>
+              <option>Waterproofing</option>
+            </optgroup>
+          </SELECT><BR><BR>
+        <label>RENOVATION PROGRESS:</label>
+          <progress value="60" max="100"></progress><br>60% of the renovation work has been completed
+          <br><br>
+        <label>RENOVATION BUDGET USED:</label>
+          <meter value="70000" min="0" max="100000"></meter><br>₹70,000 of the ₹1,00,000 budget has
+          been used.<br><br>
+        <LABEL>UPLOAD DOCUMENTS (ADHAAR, PAN, DRIVING LICENSE):</LABEL><BR><CENTER>
+          <INPUT TYPE="FILE" NAME="DOCUMENT" ACCEPT=".PDF,.JPEB,.JPG,.PNG" REQUIRED>
+          <INPUT TYPE="FILE" NAME="DOCUMENT" ACCEPT=".PDF,.JPEB,.JPG,.PNG" REQUIRED>
+          <INPUT TYPE="FILE" NAME="DOCUMENT" ACCEPT=".PDF,.JPEB,.JPG,.PNG" REQUIRED><BR><BR>
+          <INPUT TYPE="BUTTON" VALUE="UPLOAD" SIZE="10" MAXLENGTH="10"><BR><BR></CENTER>
+        <label>UPLOAD YOUR PREFERRED WEBSITE:</label>
+          <INPUT TYPE="URL" PLACEHOLDER="Enter your preferred website"><BR><BR>
+        <label>TIME FOR VASTU:</label>
+          <INPUT TYPE="TIME" PLACEHOLDER="Enter your preferred time"><BR><BR>
+        <LABEL>PREFERRED MONTH:</LABEL> 
+          <INPUT TYPE="MONTH" PLACEHOLDER="Enter your preferred month"><BR><BR>
+        <LABEL>PREFERRED WEEK FOR PAINTING:</LABEL>
+          <INPUT TYPE="WEEK" PLACEHOLDER="Enter your preferred week"><BR><BR>
+          <INPUT TYPE="HIDDEN" VALUE="IMPORTANT NOTICE: ALL DOCUMENTS UPLOADED WILL BE KEPT CONFIDENTIAL">
+          <BR><BR>
+          <CENTER><INPUT TYPE="IMAGE" SRC="C:\Users\intel\Desktop\practice html folders\FORMS3.jpg" 
+          WIDTH="100" HEIGHT="25"><BR><BR>
+          <INPUT TYPE="SUBMIT">
+          <INPUT TYPE="RESET"></CENTER>
+     </fieldset>
+    </form>
+        <table border="2" width="600" height="150" border color="#09222b" align="center" bgcolor="#c8e9d3"   cellspacing="5" cellpadding="5">
+     <thead><b>
+     <th colspan="2"> <h2> INDEX </h2></th>
+      <tr>
+        <th width="50">SR. NO. </th>
+        <th width="100">CONTENTS</th>
+        </tr></b>
+     </thead>
+     <tbody align="center"><b><h2>
+      <tr>
+        <td>1] </td>
+        <td><a href="C:\Users\intel\Desktop\practice html folders\TABLE1.HTML">TABLES</a></td>
+      </tr></h2></b>
+      <tr>
+        <td>2] </td>
+        <td><a href="C:\Users\intel\Desktop\practice html folders\IMAGES2.HTML">IMAGES AND LISTS</a></td>
+      </tr></h2></b>
+      <tr>
+        <td>3] </td>
+        <td><a href="C:\Users\intel\Desktop\practice html folders\FORMS3.html" >FORMS</a></td>
+      </tr></h2></b>
+      <tr>
+        <td>4] </td>
+        <td><a href="" >AUDIO AND VIDEO</a></td>
+      </tr></h2></b>
+      </tbody>
+      <base
+    </table>
+  </body> 
+</html>
+    
